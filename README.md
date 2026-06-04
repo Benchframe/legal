@@ -1,5 +1,5 @@
 # Benchframe legal
 
-Dokumenty prawne aplikacji Benchframe (polityki prywatności). Publikowane przez GitHub Pages.
+Dokumenty prawne aplikacji Benchframe (polityki prywatności, regulaminy). Publikowane przez GitHub Pages.
 
-- CashLens: `/cashlens/privacy/`
+- CashLens: `/cashlens/privacy/`, `/cashlens/terms/`
